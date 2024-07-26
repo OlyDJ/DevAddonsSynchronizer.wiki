@@ -12,4 +12,4 @@
 
 ![AAU_3](https://github.com/user-attachments/assets/eefb0a50-eb4d-497a-8a3c-b03dfbf4a29e)
 
-5. "Recent addons" will show up after closing and opening Blender again, so you can start the process again without selecting source path again, with just 1 click.
+5. "Recent addons" will show up after closing and opening Blender again, so you can start the process again without selecting source path, with just 1 click.
