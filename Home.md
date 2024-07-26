@@ -21,7 +21,7 @@ After saving modified files, the folder must be compressed to a ZIP file, and th
 
 BlenderMarket: 
 
-Gumroad: 
+Gumroad: [https://oliviercrespo.gumroad.com/l/auto_addon_updater](https://oliviercrespo.gumroad.com/l/auto_addon_updater)
 
 Video Tutorial: 
 
