@@ -8,8 +8,8 @@
 
 3. Press "Update selected addon" button to start the process.
 
-4. In "Recent addons" list a new item is created with all the info. Just select the add-on you want, and press "Update addon" button to zip and reinstall it again.
+In "Recent addons" list a new item is created with all the info. Just select the add-on you want, and press "Update addon" button to zip and reinstall it again.
 
 ![AAU_3](https://github.com/user-attachments/assets/eefb0a50-eb4d-497a-8a3c-b03dfbf4a29e)
 
-5. "Recent addons" will show up after closing and opening Blender again, so you can start the process again without selecting source path, with just 1 click.
+"Recent addons" list will show up after closing and opening Blender again, so you can start the process again without selecting source path, with just 1 click.
