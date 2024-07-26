@@ -20,26 +20,25 @@ Well, it is not true. We can tweak some stuff, to get something similar to that 
 
 ## Links:
 
-BlenderMarket: [https://blendermarket.com/products/three-layer-rendering](https://blendermarket.com/products/three-layer-rendering)
+BlenderMarket: 
 
-Gumroad: [https://oliviercrespo.gumroad.com/l/ThreeLayerRendering](https://oliviercrespo.gumroad.com/l/ThreeLayerRendering)
+Gumroad: 
 
-Video Tutorial: https://youtu.be/FECkV_0sAl4
+Video Tutorial: 
 
 
 ## Documentation
 
 ### Guides and Info
 
-- [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
-- [How to install this add-on - v1.3](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-add%E2%80%90on-v1.3)
-- [How to install this add-on (Outdated)](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon)
+- [How to use this add-on](https://github.com/OlyDJ/AutoAddonUpdater/wiki/How-to-use-this-addon)
+- [How to install this add-on](https://github.com/OlyDJ/AutoAddonUpdater/wiki/How-to-install-this-addon)
 
 ### Changelog
 
-- [Changelog](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Changelog)
+- [Changelog](https://github.com/OlyDJ/AutoAddonUpdater/wiki/Changelog)
 
 ### Troubleshooting
 
-- [Most asked question](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Most-asked-questions)
+- [Most asked question](https://github.com/OlyDJ/AutoAddonUpdater/wiki/Most-asked-questions)
 
