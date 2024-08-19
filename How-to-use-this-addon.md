@@ -14,7 +14,7 @@ In "Recents Add-ons" list a new item is created. You can backup Recents list to 
 
 ![das_5](https://github.com/user-attachments/assets/d9de5510-6907-4c35-ab76-5e4aefc4efb0)
 
-4. Select the add-on you wantYou will be able to "Update" (install) it, "Open" source path directory, "Edit" __init__.py file by opening it in Text Editor, mark it as "Default" (for OSKey+U shortcut in View3D window) and "Remove" it from Recents list.
+4. You will be able to "Update" (install) it, "Open" source path directory, "Edit" __init__.py file by opening it in Text Editor, mark it as "Default" (for OSKey+U shortcut in View3D window) and "Remove" it from Recents list.
 
 ![das_6](https://github.com/user-attachments/assets/cd5390da-0799-44d0-b832-7e3c549a78fc)
 
