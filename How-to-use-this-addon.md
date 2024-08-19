@@ -10,9 +10,11 @@
 
 3. Press "Update selected add-on" button to zip (if "Create ZIP" is enabled) and install it.
 
-In "Recents Add-ons" list a new item is created. Just select the add-on you want, and you will be able to "Update" (install) it, "Open" source path directory, "Edit" __init__.py file by opening it in Text Editor, mark it as "Default" (for OSKey+U shortcut in View3D window) and "Remove" it from Recents list.
+In "Recents Add-ons" list a new item is created, now just select the add-on you want.
 
 ![das_5](https://github.com/user-attachments/assets/d9de5510-6907-4c35-ab76-5e4aefc4efb0)
+
+4. You will be able to "Update" (install) it, "Open" source path directory, "Edit" __init__.py file by opening it in Text Editor, mark it as "Default" (for OSKey+U shortcut in View3D window) and "Remove" it from Recents list.
 
 "Recent add-ons" list will show up after closing and opening Blender again, so you can start the process again without selecting source path, with just 1 click.
 
