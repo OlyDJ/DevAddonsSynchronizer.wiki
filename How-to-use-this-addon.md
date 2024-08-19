@@ -1,17 +1,19 @@
+## Select add-on source code path
+
 1. Press "Select source path" button and select your add-on's path.
 
 ![das_3](https://github.com/user-attachments/assets/32016987-8f56-4143-8cba-fd1c78076fdf)
 
-2. A Info section appears, with the add-on name, the selected source path and the target zip file. You can change the target file, by default it will create the zip in the same folder where Source path folder is in.
+2. An Info section appears, with the add-on name, the selected source path and the target zip file (if "Create ZIP" is enabled). You can change the target file, by default it will create the zip in the same folder where Source path folder is in.
 
 ![das_4](https://github.com/user-attachments/assets/d12d2825-f044-4c43-b983-05d297b0ffcd)
 
-3. Press "Update selected addon" button to start the process.
+3. Press "Update selected add-on" button to zip (if "Create ZIP" is enabled) and install it.
 
-In "Recent addons" list a new item is created with all the info. Just select the add-on you want, and press "Update addon" button to zip and reinstall it again.
+In "Recents Add-ons" list a new item is created. Just select the add-on you want, and you will be able to "Update" (install) it, "Open" source path directory, "Edit" __init__.py file by opening it in Text Editor, mark it as "Default" (for OSKey+U shortcut in View3D window) and "Remove" it from Recents list.
 
 ![das_5](https://github.com/user-attachments/assets/d9de5510-6907-4c35-ab76-5e4aefc4efb0)
 
-"Recent addons" list will show up after closing and opening Blender again, so you can start the process again without selecting source path, with just 1 click.
+"Recent add-ons" list will show up after closing and opening Blender again, so you can start the process again without selecting source path, with just 1 click.
 
-![das_6](https://github.com/user-attachments/assets/3784ee43-4fa8-4063-88e4-4fe17c3787d9)
+![das_6](https://github.com/user-attachments/assets/cd5390da-0799-44d0-b832-7e3c549a78fc)
