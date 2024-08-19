@@ -4,7 +4,7 @@
 
 ![das_3](https://github.com/user-attachments/assets/32016987-8f56-4143-8cba-fd1c78076fdf)
 
-2. An Info section appears, with the add-on name, the selected source path and the target zip file (if "Create ZIP" is enabled). You can change the target file, by default it will create the zip in the same folder where Source path folder is in.
+2. Info section appears, showing add-on name, selected source path and target zip file (if "Create ZIP" is enabled). You can change target file path, by default it will create the zip in the same folder where Source path folder is in.
 
 ![das_4](https://github.com/user-attachments/assets/d12d2825-f044-4c43-b983-05d297b0ffcd)
 
