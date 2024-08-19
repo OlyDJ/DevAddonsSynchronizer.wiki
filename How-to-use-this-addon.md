@@ -16,6 +16,6 @@ In "Recents Add-ons" list a new item is created. You can backup Recents list to 
 
 4. Select the add-on you wantYou will be able to "Update" (install) it, "Open" source path directory, "Edit" __init__.py file by opening it in Text Editor, mark it as "Default" (for OSKey+U shortcut in View3D window) and "Remove" it from Recents list.
 
-"Recent add-ons" list will show up after closing and opening Blender again, so you can start the process again without selecting source path, with just 1 click.
-
 ![das_6](https://github.com/user-attachments/assets/cd5390da-0799-44d0-b832-7e3c549a78fc)
+
+"Recent add-ons" list will be removed if you uninstall DevAddonsSync. You can create backups and load them each time you uninstall DevAddonsSync, or you can specify custom "Recent add-ons" list file path in Preferences panel.
