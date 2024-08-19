@@ -1,27 +1,49 @@
-## Auto Addon Updater - Blender Add-on
+# Dev Addons Synchronizer
 
-Automatically zip selected addon source path and reinstall it in just 1 click.
+Synchronize your installed add-ons with a single click or by pressing OSKey+U.
 
-Select your add-on source folder path, and press "Update addon" button. It will zip and install it automatically.
-You will find "Recent addons" list, which will speed up the process even more.
+DevAddonsSync helps you with the tedious task of testing every change you make to your extensions' source code, either by editing the installed add-ons directly, or with the source code in any other location (local or network).
 
-### Features
+Select the add-on you want to be "Default" from the list, edit the source code (with Text Editor or any other program) and press OSKey+U in View3D. The add-on is automatically installed, and a ZIP file is created ready for sharing (if "Create ZIP file" is enabled).
 
-Support for Blender 4.2 + (Only Extensions)
+## Features:
 
-- Zip and install selected add-on source path automatically.
-- "Recent Addons" list interface. Once you successfully process an add-on it will show up in Recent Addons list, from there you can zip and reinstall it again with just 1 click.
+### List of installed add-ons
+- Option to show only user add-ons.
+- Option to open the .py file of the selected add-on in Text Editor.
+- Option to open the directory of the selected add-on.
+- Option to create a ZIP file of the selected add-on.
+- Option to sync the selected add-on.
+- Option to make the selected add-on "Default" (pressing OSKey+Alt+U in 3DView syncs it automatically)
 
-### Why I created AAU?
+### Select the path to your add-on
+- Option to create a ZIP file from the selected path.
+- Option to verify the ZIP file by installing it.
+- Option to install the add-on from the selected path.
+- Option to uninstall before installing.
+- Once an add-on is installed, it is added to the list of recent add-ons.
 
-For Blender Add-ons developers, the task to test each code change is kind of tedious.
-After saving modified files, the folder must be compressed to a ZIP file, and then reinstalled in Blender. While now (Blender 4.2) we can drag and drop the zip into Blender directly, for a developer is a waste of time.
+### List of recent add-ons
+- Option to open the .py file of the selected add-on in Text Editor.
+- Option to open the directory of the selected add-on.
+- Option to create a ZIP file of the selected add-on.
+- Option to install the selected add-on.
+- Option to uninstall before installing the selected add-on.
+- Option to make the selected add-on "Default" (pressing OSKey+U in 3DView installs it automatically)
+- Option to remove the selected add-on from the "Recent" list.
+- Option to create a backup of the "Recent" list.
+- Option to load a backup of the "Recent" list.
 
+### DevAddonsSync Preferences
+- Option to select the location of the "Recent" list.
+
+## Why I created DAS?
+For Blender Add-ons developers, the task to test each code change is kind of tedious. After saving modified files, the folder must be compressed to a ZIP file, and then reinstalled in Blender. While now (Blender 4.2) we can drag and drop the zip into Blender directly, for a developer it is a waste of time. Developers tend to create scripts to automate that process, but DevAddonsSync will speed up your workflow like never before.
 ## Links:
 
 BlenderMarket: 
 
-Gumroad: [https://oliviercrespo.gumroad.com/l/auto_addon_updater](https://oliviercrespo.gumroad.com/l/auto_addon_updater)
+Gumroad: 
 
 Video Tutorial: 
 
@@ -30,14 +52,14 @@ Video Tutorial:
 
 ### Guides and Info
 
-- [How to use this add-on](https://github.com/OlyDJ/AutoAddonUpdater/wiki/How-to-use-this-addon)
-- [How to install this add-on](https://github.com/OlyDJ/AutoAddonUpdater/wiki/How-to-install-this-addon)
+- [How to use this add-on](https://github.com/OlyDJ/DevAddonsSync/wiki/How-to-use-this-addon)
+- [How to install this add-on](https://github.com/OlyDJ/DevAddonsSync/wiki/How-to-install-this-addon)
 
 ### Changelog
 
-- [Changelog](https://github.com/OlyDJ/AutoAddonUpdater/wiki/Changelog)
+- [Changelog](https://github.com/OlyDJ/DevAddonsSync/wiki/Changelog)
 
 ### Troubleshooting
 
-- [Most asked question](https://github.com/OlyDJ/AutoAddonUpdater/wiki/Most-asked-questions)
+- [Most asked question](https://github.com/OlyDJ/DevAddonsSync/wiki/Most-asked-questions)
 
