@@ -4,10 +4,9 @@
 
 ![das_2](https://github.com/user-attachments/assets/233824d7-2de4-4ff7-aec3-a52a5b7c70ac)
 
-4. You will be able to "Synchronize" (disable and enable) it, mark it as "Default" (for OSKey+Alt+U shortcut in View3D window), "Open" source path directory, and "Edit" __init__.py file by opening it in Text Editor.
+2. You can "Synchronize" (disable and enable) it, mark it as "Default" (for OSKey+Alt+U shortcut in View3D window), "Open" source path directory, and "Edit" __init__.py file by opening it in Text Editor.
 
 ![das_1](https://github.com/user-attachments/assets/46b10657-bf38-4b33-a984-1da00730c427)
-
 
 ## Select add-on source code path
 
