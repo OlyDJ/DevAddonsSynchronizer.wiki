@@ -13,13 +13,16 @@ Select the add-on you want to be "Default" from the list, edit the source code (
 - Option to open the .py file of the selected add-on in Text Editor.
 - Option to open the directory of the selected add-on.
 - Option to create a ZIP file of the selected add-on.
+- Option to verify the ZIP file by installing it.
 - Option to sync the selected add-on.
+- Option to show install errors.
 - Option to make the selected add-on "Default" (pressing OSKey+Alt+U in 3DView syncs it automatically)
 
 ### Select the path to your add-on
 - Option to create a ZIP file from the selected path.
 - Option to verify the ZIP file by installing it.
 - Option to install the add-on from the selected path.
+- Option to show install errors.
 - Option to uninstall before installing.
 - Once an add-on is installed, it is added to the list of recent add-ons.
 
@@ -27,6 +30,7 @@ Select the add-on you want to be "Default" from the list, edit the source code (
 - Option to open the .py file of the selected add-on in Text Editor.
 - Option to open the directory of the selected add-on.
 - Option to create a ZIP file of the selected add-on.
+- Option to verify the ZIP file by installing it.
 - Option to install the selected add-on.
 - Option to uninstall before installing the selected add-on.
 - Option to make the selected add-on "Default" (pressing OSKey+U in 3DView installs it automatically)
@@ -39,6 +43,7 @@ Select the add-on you want to be "Default" from the list, edit the source code (
 
 ## Why I created DAS?
 For Blender Add-ons developers, the task to test each code change is kind of tedious. After saving modified files, the folder must be compressed to a ZIP file, and then reinstalled in Blender. While now (Blender 4.2) we can drag and drop the zip into Blender directly, for a developer it is a waste of time. Developers tend to create scripts to automate that process, but DevAddonsSync will speed up your workflow like never before.
+
 ## Links:
 
 BlenderMarket: 
