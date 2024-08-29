@@ -16,7 +16,7 @@ Select the add-on you want to be "Default" from the list, edit the source code (
 - Option to verify the ZIP file by installing it.
 - Option to sync (update and enable) the selected add-on.
 - Option to show install errors.
-- Option to make the selected add-on "Default", then pressing OSKey+Alt+U (Ctrl+9Alt+U in Windows) in 3DView syncs it automatically)
+- Option to make the selected add-on "Default", then pressing OSKey+Alt+U (Ctrl+Alt+U in Windows) in 3DView syncs it automatically.
 
 ### Select the path to your add-on
 - Option to create a ZIP file from the selected path.
@@ -33,7 +33,7 @@ Select the add-on you want to be "Default" from the list, edit the source code (
 - Option to verify the ZIP file by installing it.
 - Option to install the selected add-on.
 - Option to uninstall before installing the selected add-on.
-- Option to make the selected add-on "Default" (pressing OSKey+U in 3DView installs it automatically)
+- Option to make the selected add-on "Default", then pressing OSKey+U (Ctrl+U in Windows) in 3DView install it automatically.
 - Option to remove the selected add-on from the "Recent" list.
 - Option to create a backup of the "Recent" list.
 - Option to load a backup of the "Recent" list.
