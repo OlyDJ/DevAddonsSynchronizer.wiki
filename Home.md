@@ -14,9 +14,9 @@ Select the add-on you want to be "Default" from the list, edit the source code (
 - Option to open the directory of the selected add-on.
 - Option to create a ZIP file of the selected add-on.
 - Option to verify the ZIP file by installing it.
-- Option to sync the selected add-on.
+- Option to sync (update and enable) the selected add-on.
 - Option to show install errors.
-- Option to make the selected add-on "Default" (pressing OSKey+Alt+U in 3DView syncs it automatically)
+- Option to make the selected add-on "Default", then pressing OSKey+Alt+U (Ctrl+9Alt+U in Windows) in 3DView syncs it automatically)
 
 ### Select the path to your add-on
 - Option to create a ZIP file from the selected path.
@@ -46,9 +46,7 @@ For Blender Add-ons developers, the task to test each code change is kind of ted
 
 ## Links:
 
-BlenderMarket: 
-
-Gumroad: 
+Gumroad: [https://oliviercrespo.gumroad.com/l/dev_addons_synchronizer](https://oliviercrespo.gumroad.com/l/dev_addons_synchronizer)
 
 Video Tutorial: 
 
