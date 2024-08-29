@@ -48,7 +48,7 @@ For Blender Add-ons developers, the task to test each code change is kind of ted
 
 Gumroad: [https://oliviercrespo.gumroad.com/l/dev_addons_synchronizer](https://oliviercrespo.gumroad.com/l/dev_addons_synchronizer)
 
-Video Tutorial: 
+Video Tutorial: [https://youtu.be/MWamL4y5WAk](https://youtu.be/MWamL4y5WAk)
 
 
 ## Documentation
