@@ -1,3 +1,39 @@
+DAS v2.0.2
+
+- Fixed Item random icons change each time Blender starts.
+
+DAS v2.0.1
+
+- Fixed temporal file path error.
+
+DAS v2.0.0
+
+Core Architecture Overhaul. 
+This release features a 100% rewrite of the underlying code, providing a much more robust and maintainable foundation.
+
+- Added Blender 5.2+ Compatibility: Ensures seamless operation on current Blender versions.
+- Added List Reordering: Ability to move items up and down within standard UI lists.
+- Added Random Icon Generator: Dedicated option to instantly assign random icons to list elements.
+- Fixed: Eliminated an initialization error that caused the addon to crash on its first installation.
+- Overhauled "Change Category": The category logic has been fixed and behaves exactly as expected.
+- UI Cleanup: Removed the unnecessary "Installed Addons" panel to reduce visual clutter.
+
+DAS v1.1.6
+
+- Fixed random Blender crash after changing N-Side panel label.
+
+DAS v1.1.5
+
+- Source code is not longer one .py file. Functions and Panels are in separated files.
+- Fixed bug where if shortcut is changed, and then user changes it again to default, it does not update it.
+
+DAS v1.1.4
+
+- Added Info reports with created zip file path.
+- Changed way to identify add-ons to be enabled or disabled.
+- Changed Enable and Disable add-ons method.
+- Fixed bug where Default Installed add-on setting is reset automatically.
+
 DAS v1.1.3
 
 - Fixed bug where Zip file is not created while synchronizing any Installed add-on.
